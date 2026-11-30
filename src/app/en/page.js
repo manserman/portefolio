@@ -221,12 +221,13 @@ export default function HomeEn() {
                   (modernization of a safety-critical traceability system,
                   Java 6 → 17), then on the <strong>ORCI project</strong>, a
                   European initiative for AI-driven air-traffic optimization,
-                  with a multi-protocol middleware (REST · AMQP 1.0 · RPC). At{" "}
-                  <strong>ISA Software</strong>, I now work in Rust, gRPC and
-                  React on <strong>INCA</strong>, a platform that assesses the
-                  climate impact of air traffic, and on{" "}
+                  with a multi-protocol middleware (REST · AMQP 1.0 · RPC). ORCI
+                  won the <strong>Exploratory Research Award</strong> at the
+                  Digital European Sky Awards 2026 (SESAR). I then contributed to{" "}
                   <strong>C3 Display</strong>, a radar display library for
-                  air-traffic control.
+                  air-traffic control, and I now work in Rust, gRPC and React on{" "}
+                  <strong>INCA</strong>, a platform that assesses the climate
+                  impact of air traffic.
                 </p>
                 <p>
                   In parallel, I design and ship my own apps. Three of them are live

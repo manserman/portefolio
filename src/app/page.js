@@ -222,12 +222,13 @@ export default function Home() {
                   traçabilité critique pour la sécurité automobile, Java 6 → 17),
                   puis sur le <strong>projet ORCI</strong>, initiative européenne
                   d'optimisation du trafic aérien par IA, avec un middleware
-                  multi-protocole (REST · AMQP 1.0 · RPC). Chez{" "}
-                  <strong>ISA Software</strong>, je développe aujourd&apos;hui en
-                  Rust, gRPC et React sur <strong>INCA</strong>, une plateforme
-                  d&apos;évaluation de l&apos;impact climatique du trafic aérien, et sur{" "}
+                  multi-protocole (REST · AMQP 1.0 · RPC). ORCI a remporté
+                  l&apos;<strong>Exploratory Research Award</strong> aux Digital
+                  European Sky Awards 2026 (SESAR). J&apos;ai ensuite contribué à{" "}
                   <strong>C3 Display</strong>, une bibliothèque d&apos;affichage
-                  radar pour le contrôle aérien.
+                  radar pour le contrôle aérien, et je développe aujourd&apos;hui
+                  en Rust, gRPC et React sur <strong>INCA</strong>, une plateforme
+                  d&apos;évaluation de l&apos;impact climatique du trafic aérien.
                 </p>
                 <p>
                   En parallèle, je conçois et publie mes propres applications.

@@ -38,24 +38,21 @@ export default function data_exp() {
     logo: "isa.jpeg",
     lieu: "Ville de Paris, Île-de-France, France",
     description:
-      "Développement logiciel pour la gestion du trafic aérien : la plateforme INCA (Rust, gRPC, React), la bibliothèque d'affichage radar C3 Display (TypeScript, React) et le middleware du projet européen ORCI",
+      "Middleware de communication du projet européen ORCI, lauréat de l'Exploratory Research Award aux Digital European Sky Awards 2026 (SESAR), puis la bibliothèque d'affichage radar C3 Display (TypeScript, React) et aujourd'hui la plateforme INCA (Rust, gRPC, React)",
     detail:
-      "Chez ISA Software, je travaille sur trois projets du domaine du trafic aérien. INCA est une plateforme d'évaluation de l'impact climatique du trafic aérien : un cœur de calcul en Rust, une API gRPC et un client web React. C3 Display est une bibliothèque d'affichage radar WebGL pour des outils de contrôle aérien, écrite en TypeScript avec des composants React. Dans le cadre du projet ORCI, initiative financée par l'Union Européenne visant à optimiser la gestion du trafic aérien grâce à l'intelligence artificielle et à l'automatisation, et regroupant trois équipes dans différents pays : Conception et développement d'un middleware de communication pour systèmes distribués, faisant le lien entre une plateforme de simulation de trafic aérien existante (communiquant via RPC) et des agents IA, afin de permettre une communication fluide et en temps réel. Collaboration étroite avec des équipes pluridisciplinaires en Espagne, au Portugal et en France pour garantir l'interopérabilité et la conformité avec les exigences du projet européen, tout en relevant les défis techniques des environnements distribués.",
+      "Dans le cadre du projet ORCI, initiative financée par l'Union Européenne visant à optimiser la gestion du trafic aérien grâce à l'intelligence artificielle et à l'automatisation, et regroupant trois équipes dans différents pays : Conception et développement d'un middleware de communication pour systèmes distribués, faisant le lien entre une plateforme de simulation de trafic aérien existante (communiquant via RPC) et des agents IA, afin de permettre une communication fluide et en temps réel. Collaboration étroite avec des équipes pluridisciplinaires en Espagne, au Portugal et en France pour garantir l'interopérabilité et la conformité avec les exigences du projet européen, tout en relevant les défis techniques des environnements distribués. ORCI a remporté l'Exploratory Research Award aux Digital European Sky Awards 2026 (SESAR). J'ai ensuite contribué à C3 Display, une bibliothèque d'affichage radar WebGL pour des outils de contrôle aérien, écrite en TypeScript avec des composants React. Je travaille aujourd'hui sur INCA, une plateforme d'évaluation de l'impact climatique du trafic aérien : un cœur de calcul en Rust, une API gRPC et un client web React.",
     missions: [
-      "INCA : développement du cœur de calcul en Rust et de son API gRPC (Protocol Buffers), avec un client web en React et TypeScript",
-      "INCA : intégration d'un moteur scientifique Python piloté depuis Rust, avec tests automatisés et intégration continue",
-      "C3 Display : contribution à une bibliothèque d'affichage radar WebGL (TypeScript, MapLibre GL, deck.gl) et à ses composants React",
       "Développement d'un middleware supportant plusieurs protocoles (REST, AMQP 1.0, RPC) avec un focus sur la communication temps réel via AMQP 1.0",
       "Conception et réalisation d'un wrapper Python pour l'intégration des agents IA",
       "Développement d'une interface en temps réel (React, REST, WebSockets) répliquant les fonctionnalités de la plateforme de simulation de trafic aérien, et amélioration de l'ergonomie et de l'accessibilité pour les utilisateurs",
       "Conception et implémentation d'un service REST pour l'intégration frontend-backend",
       "Participation à la conception de l'architecture et à la rédaction de la documentation technique",
-      "Collaboration avec des équipes internationales pour assurer l'interopérabilité, la scalabilité et la conformité européenne"
+      "Collaboration avec des équipes internationales pour assurer l'interopérabilité, la scalabilité et la conformité européenne",
+      "C3 Display : contribution à une bibliothèque d'affichage radar WebGL (TypeScript, MapLibre GL, deck.gl) et à ses composants React",
+      "INCA : développement du cœur de calcul en Rust et de son API gRPC (Protocol Buffers), avec un client web en React et TypeScript",
+      "INCA : intégration d'un moteur scientifique Python piloté depuis Rust, avec tests automatisés et intégration continue"
     ],
     competences: [
-      "Développement Rust (calcul parallèle, services gRPC)",
-      "Contrats d'API gRPC et Protocol Buffers",
-      "Interfaces React et TypeScript, cartographie WebGL",
       "Architecture de systèmes distribués",
       "Conception de solutions middleware robustes",
       "Intégration de protocoles (REST, AMQP 1.0, RPC)",
@@ -64,7 +61,10 @@ export default function data_exp() {
       "Développement Python (wrappers pour intégration IA)",
       "Conception et implémentation de services REST",
       "Collaboration en équipes internationales",
-      "Conformité aux standards européens"
+      "Conformité aux standards européens",
+      "Interfaces React et TypeScript, cartographie WebGL",
+      "Développement Rust (calcul parallèle, services gRPC)",
+      "Contrats d'API gRPC et Protocol Buffers"
     ],
     debut: "Avril 2025",
     fin: "Présent",
