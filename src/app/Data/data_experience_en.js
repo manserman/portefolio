@@ -39,10 +39,13 @@ export default function data_exp_en() {
       logo: "isa.jpeg",
       lieu: "Paris, Île-de-France, France",
       description:
-        "Designing and building a communication middleware for distributed systems within ORCI — a European initiative on AI-driven air-traffic optimization.",
+        "Software development for air-traffic management: the INCA platform (Rust, gRPC, React), the C3 Display radar display library (TypeScript, React) and the middleware of the European ORCI project.",
       detail:
-        "Within the ORCI project, an EU-funded initiative aiming to optimize air-traffic management through AI and automation across three teams in different countries: designed and built a communication middleware for distributed systems, bridging an existing air-traffic simulation platform (RPC-based) with AI agents to enable smooth real-time communication. Worked closely with cross-functional teams in Spain, Portugal and France to ensure interoperability and compliance with the European project requirements while solving the technical challenges of distributed environments.",
+        "At ISA Software, I work on three air-traffic projects. INCA is a platform that assesses the climate impact of air traffic: a Rust compute core, a gRPC API and a React web client. C3 Display is a WebGL radar display library for air-traffic control tools, written in TypeScript with React components. Within the ORCI project, an EU-funded initiative aiming to optimize air-traffic management through AI and automation across three teams in different countries: designed and built a communication middleware for distributed systems, bridging an existing air-traffic simulation platform (RPC-based) with AI agents to enable smooth real-time communication. Worked closely with cross-functional teams in Spain, Portugal and France to ensure interoperability and compliance with the European project requirements while solving the technical challenges of distributed environments.",
       missions: [
+        "INCA: built the compute core in Rust and its gRPC API (Protocol Buffers), with a web client in React and TypeScript",
+        "INCA: integrated a Python scientific engine driven from Rust, with automated tests and continuous integration",
+        "C3 Display: contributed to a WebGL radar display library (TypeScript, MapLibre GL, deck.gl) and its React components",
         "Built a multi-protocol middleware (REST, AMQP 1.0, RPC) with a focus on real-time communication over AMQP 1.0",
         "Designed and implemented a Python wrapper to integrate AI agents",
         "Built a real-time interface (React, REST, WebSockets) replicating features of the air-traffic simulation platform, with improved ergonomics and accessibility",
@@ -51,6 +54,9 @@ export default function data_exp_en() {
         "Collaborated with international teams to ensure interoperability, scalability and EU compliance",
       ],
       competences: [
+        "Rust development (parallel computing, gRPC services)",
+        "gRPC and Protocol Buffers API contracts",
+        "React and TypeScript interfaces, WebGL mapping",
         "Distributed-systems architecture",
         "Robust middleware design",
         "Protocol integration (REST, AMQP 1.0, RPC)",

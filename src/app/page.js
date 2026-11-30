@@ -8,7 +8,7 @@ import data_comp from "./Data/data_competences";
 const STACK = [
   {
     label: "Backend",
-    items: ["Java", "Spring Boot", "NestJS", "TypeScript", "Node.js", "Rust", "gRPC", "Python", "PostgreSQL", "Redis", "Prisma", "BullMQ"],
+    items: ["Java", "Spring Boot", "NestJS", "TypeScript", "Node.js", "Rust", "gRPC", "Protocol Buffers", "Python", "PostgreSQL", "Redis", "Prisma", "BullMQ"],
   },
   {
     label: "IA générative & automatisation",
@@ -16,7 +16,7 @@ const STACK = [
   },
   {
     label: "Mobile & Web",
-    items: ["React Native", "Expo", "React", "Reanimated", "Next.js"],
+    items: ["React Native", "Expo", "React", "Reanimated", "Next.js", "MapLibre GL", "deck.gl"],
   },
   {
     label: "Cloud & DevOps",
@@ -222,7 +222,12 @@ export default function Home() {
                   traçabilité critique pour la sécurité automobile, Java 6 → 17),
                   puis sur le <strong>projet ORCI</strong>, initiative européenne
                   d'optimisation du trafic aérien par IA, avec un middleware
-                  multi-protocole (REST · AMQP 1.0 · RPC).
+                  multi-protocole (REST · AMQP 1.0 · RPC). Chez{" "}
+                  <strong>ISA Software</strong>, je développe aujourd&apos;hui en
+                  Rust, gRPC et React sur <strong>INCA</strong>, une plateforme
+                  d&apos;évaluation de l&apos;impact climatique du trafic aérien, et sur{" "}
+                  <strong>C3 Display</strong>, une bibliothèque d&apos;affichage
+                  radar pour le contrôle aérien.
                 </p>
                 <p>
                   En parallèle, je conçois et publie mes propres applications.

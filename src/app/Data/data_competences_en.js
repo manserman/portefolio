@@ -6,7 +6,7 @@ export default function data_comp_en() {
         "Design, write and ship production code — from backend to mobile.",
       competences: [
         "Translate business needs into technical requirements",
-        "Design, build and test backend (Java · NestJS) and mobile (React Native · Expo) applications",
+        "Design, build and test backend (Java · Rust · NestJS), web (React · TypeScript) and mobile (React Native · Expo) applications",
         "Modify and port existing applications to new platforms",
         "Write, debug and review code under production constraints",
         "Document architectural decisions and development processes",
@@ -19,6 +19,7 @@ export default function data_comp_en() {
         "Bring heterogeneous components together into systems that are readable, robust and built to evolve.",
       competences: [
         "Design multi-protocol middleware architectures (REST · AMQP 1.0 · RPC)",
+        "Define gRPC API contracts (Protocol Buffers) shared between a Rust core and a React client",
         "Model and operate relational databases (PostgreSQL · Prisma)",
         "Set up message queues and asynchronous processing (BullMQ · AMQP)",
         "Optimize performance through caching and targeted invalidation (Redis)",
